@@ -11,7 +11,7 @@ permissions:
   contents: write   # to commit updated manifest back
 
 env:
-  AWS_REGION: us-east-1
+  AWS_REGION: ap-south-1
   ECR_REPOSITORY: sample-app
   EKS_NAMESPACE: default
 
