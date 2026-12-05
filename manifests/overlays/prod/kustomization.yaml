@@ -5,4 +5,4 @@ resources:
 images:
 - name: 007427784670.dkr.ecr.us-east-1.amazonaws.com/sample-app
   newName: 007427784670.dkr.ecr.us-east-1.amazonaws.com/sample-app
-  newTag: 279030d
+  newTag: 3173b2f
