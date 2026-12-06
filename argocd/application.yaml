@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: git@github.com:niketjagdale/simple-app.git
+    repoURL: https://github.com/niketjagdale/simple-app.git
     targetRevision: main
     path: manifests/overlays/prod
   destination:
