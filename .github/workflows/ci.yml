@@ -6,7 +6,7 @@ on:
     paths:
       - 'app/**'
 
-      workflow_dispatch:
+  workflow_dispatch:
 
 permissions:
   id-token: write   # for OIDC auth to AWS
