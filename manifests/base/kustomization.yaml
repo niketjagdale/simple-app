@@ -4,4 +4,3 @@ namespace: sample-app
 resources:
   - deployment.yaml
   - service.yaml
-  - ingress.yaml
