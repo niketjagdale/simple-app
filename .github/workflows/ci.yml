@@ -82,7 +82,7 @@ jobs:
       - name: Update image tag
         run: |
           cd manifests/overlays/prod
-          kustomize edit set image 382187823287.dkr.ecr.ap-south-1.amazonaws.com/sample-app=382187823287.dkr.ecr.ap-south-1.amazonaws.com/sample-app:${{ needs.build-and-push.outputs.image_tag }}
+          kustomize edit set image 382187823287.dkr.ecr.ap-south-1.amazonaws.com/simple-app=382187823287.dkr.ecr.ap-south-1.amazonaws.com/sample-app:${{ needs.build-and-push.outputs.image_tag }}
 
       - name: Commit and push changes
         run: |
